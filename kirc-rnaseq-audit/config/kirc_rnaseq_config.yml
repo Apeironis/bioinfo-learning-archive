@@ -1,0 +1,43 @@
+# 2026-10-25
+# Project RNA-seq data provenance and reproducibility configuration for GDC/TCGAbiolinks
+
+TCGAbiolinks_query:
+  project: "TCGA-KIRC"
+  data.category: "Transcriptome Profiling"
+  data.type: "Gene Expression Quantification"
+  workflow.type: "STAR - Counts"
+  experimental.strategy: "RNA-Seq"
+  legacy: FALSE
+
+reference:
+  genome_assembly: "GRCh38.d1.vd1"
+  annotation_version: "GENCODE v36"
+
+alignment_workflow:
+  aligner: "STAR"
+  star_version: "2.7.5c"
+  method: "two-pass"
+  strand_specificity: "unstranded"
+  output_metrics:
+    - "raw_read_counts"
+    - "FPKM"
+    - "FPKM-UQ"
+    - "TPM"
+
+# GDC mRNA Analysis Pipeline公开的STAR核心参数，供参考
+STAR_key_parameters:
+  runThreadN: 8
+  outFilterMultimapScoreRange: 1
+  outFilterMultimapNmax: 20
+  outFilterMismatchNmax: 10
+  alignIntronMax: 500000
+  alignMatesGapMax: 1000000
+  sjdbScore: 2
+  alignSJDBoverhangMin: 1
+  genomeLoad: "NoSharedMemory"
+  outFilterMatchNminOverLread: 0.33
+  outFilterScoreMinOverLread: 0.33
+  sjdbOverhang: 100
+  outSAMstrandField: "intronMotif"
+  # GDC使用两遍法
+

@@ -1,0 +1,23 @@
+kirc-rnaseq-audit/
+├── README.md	# 最后写？
+├── config/
+│   └── example_config.yml
+├── data/
+│   ├── raw/          # 不提交大文件，写 .gitignore
+│   └── processed/
+├── docs/	# “审计证据”？
+│   ├── 00-problem.md
+│   ├── 01-data-dictionary.md
+│   ├── 02-sample-selection.md
+│   ├── decision-log.md
+│   └── limitations.md
+├── src/ 	# 可复用函数
+│   ├── io/
+│   ├── qc/
+│   ├── differential/
+│   ├── survival/
+│   └── report/
+├── tests/
+├── notebooks/        # 探索
+├── results/          # 小结果提交，大文件忽略
+└── environment.yml
