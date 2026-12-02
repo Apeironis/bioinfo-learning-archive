@@ -9,6 +9,8 @@ TCGAbiolinks_query:
   experimental.strategy: "RNA-Seq"
   legacy: FALSE
 
+Access_Date: "2026-09-29"
+
 reference:
   genome_assembly: "GRCh38.d1.vd1"
   annotation_version: "GENCODE v36"
@@ -19,14 +21,13 @@ alignment_workflow:
   method: "two-pass"
   strand_specificity: "unstranded"
   output_metrics:
-    - "raw_read_counts"
-    - "FPKM"
-    - "FPKM-UQ"
-    - "TPM"
+    - unstranded:         raw read counts
+    - tpm_unstranded:     TPM
+    - fpkm_unstranded:    FPKM
+    - fpkm_uq_unstranded: FPKM-UQ
 
-# GDC mRNA Analysis Pipeline公开的STAR核心参数，供参考
+# GDC mRNA Analysis Pipeline公开的STAR参数，供参考
 STAR_key_parameters:
-  runThreadN: 8
   outFilterMultimapScoreRange: 1
   outFilterMultimapNmax: 20
   outFilterMismatchNmax: 10
@@ -39,5 +40,3 @@ STAR_key_parameters:
   outFilterScoreMinOverLread: 0.33
   sjdbOverhang: 100
   outSAMstrandField: "intronMotif"
-  # GDC使用两遍法
-

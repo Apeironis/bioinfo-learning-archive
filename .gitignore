@@ -1,2 +1,5 @@
-kirc-rnaseq-audit/data/tcga-kirc/
-!kirc-rnaseq-audit/data/tcga-kirc/.gitkeep
+kirc-rnaseq-analysis/data/tcga-kirc/*
+!kirc-rnaseq-analysis/data/tcga-kirc/.gitkeep
+
+kirc-rnaseq-analysis/data/gdc/**/*.tar.gz
+kirc-rnaseq-analysis/data/processed/*.npz

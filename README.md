@@ -1,1 +1,1 @@
-[kirc-rnaseq-audit](./kirc-rnaseq-audit/README.md)
+[kirc-rnaseq-analysis](./kirc-rnaseq-analysis/README.md)
