@@ -3,3 +3,10 @@ kirc-rnaseq-analysis/data/tcga-kirc/*
 
 kirc-rnaseq-analysis/data/gdc/**/*.tar.gz
 kirc-rnaseq-analysis/data/processed/*.npz
+
+*.db
+*.sqlite
+*.sqlite3
+
+__pycache__/
+*.pyc
